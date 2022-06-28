@@ -1,4 +1,3 @@
-# Contributing
 In case you want to contribute to Delta by providing icons please do so by creating a vector-based icon, cloning this repo and issuing a pull request with regards to these points:
 - Vectors (SVG, EPS, PDF, ...) go to the `contributed-vectors` folder 
 	-  Please keep filenames in lowercase alphabet with underscores
