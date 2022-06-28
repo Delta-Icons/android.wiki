@@ -1,2 +1,2 @@
 ### Menu
-- ➕ [Contributing](./Contributing)
+- [Contributing](./Contributing)
